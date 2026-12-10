@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b10">
+  <title>G0637 — Obsidian Thermopile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <div>
+        <p class="eyebrow">G0637 • 2D ADVENTURE</p>
+        <h1>OBSIDIAN <span>THERMOPILE</span></h1>
+        <p class="subtitle">Harvest the heat. Stabilize the quarry. Open the way.</p>
+      </div>
+      <div class="header-actions">
+        <button id="restartBtn" class="utility" type="button">Restart level (R)</button>
+        <button id="muteBtn" class="utility" type="button">Sound: On</button>
+      </div>
+    </header>
+
+    <section class="statusbar" aria-label="Game status">
+      <div><span>LEVEL</span><strong id="levelText">1 / 5</strong></div>
+      <div><span>TIME</span><strong id="timeText">90s</strong></div>
+      <div><span>DOORS</span><strong id="doorText">0 / 2</strong></div>
+      <div><span>WIND BREAKS</span><strong id="guardText">2</strong></div>
+      <div><span>EMBER</span><strong id="carryText">Empty</strong></div>
+    </section>
+
+    <section class="game-frame">
+      <canvas id="c" width="900" height="540" aria-label="Obsidian Thermopile game canvas"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <p class="eyebrow">VOLCANIC GLASS QUARRY</p>
+          <h2 id="overlayTitle">Obsidian Thermopile</h2>
+          <p id="overlayText">Collect cooling embers, seat tokens in thermopiles, hold Space to harvest heat, and power every auxiliary door.</p>
+          <button id="overlayBtn" class="primary" type="button">Start Level 1</button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p><b>MOVE</b> WASD / Arrows <span>•</span> <b>PICK UP / SEAT</b> E <span>•</span> <b>HARVEST</b> Hold Space <span>•</span> <b>WINDBREAK</b> Click a ledge <span>•</span> <b>RESTART</b> R</p>
+      <p id="message" role="status">Press Start Level 1 to begin.</p>
+    </footer>
+  </main>
+  <script src="sounds.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
